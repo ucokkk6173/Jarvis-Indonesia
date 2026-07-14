@@ -2,8 +2,12 @@ from faster_whisper import WhisperModel
 import sounddevice as sd
 from scipy.io.wavfile import write
 
+print("A. Sebelum load model")
+
 # Load model sekali saja saat program dimulai
 model = WhisperModel("small", device="cpu", compute_type="int8")
+
+print("B. Model berhasil dimuat")
 
 
 def listen():

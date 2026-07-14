@@ -1,14 +1,19 @@
+print("1. Main dimulai")
+
 from core.speech import listen
-from core.command_engine import is_wake_word
+print("2. Speech berhasil diimport")
+
+from core.command_engine import execute
+print("3. Command engine berhasil diimport")
 
 while True:
+    print("4. Masuk loop")
+
     text = listen()
+    print("5. Listen selesai:", text)
 
     if not text:
         continue
 
-    if is_wake_word(text):
-        print("✅ Wake word terdeteksi!")
-        # Nanti lanjut execute_command(text)
-    else:
-        print("❌ Bukan perintah untuk Jarvis")
+    if not execute(text):
+        break
