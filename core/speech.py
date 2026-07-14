@@ -4,8 +4,12 @@ from scipy.io.wavfile import write
 
 print("A. Sebelum load model")
 
-# Load model sekali saja saat program dimulai
-model = WhisperModel("small", device="cpu", compute_type="int8")
+# Load model sekali saat program dimulai
+model = WhisperModel(
+    "small",
+    device="cpu",
+    compute_type="int8"
+)
 
 print("B. Model berhasil dimuat")
 
@@ -14,7 +18,7 @@ def listen():
     print("🎤 Mendengarkan...")
 
     fs = 16000
-    duration = 6  # detik
+    duration = 6
 
     recording = sd.rec(
         int(duration * fs),
