@@ -1,0 +1,9 @@
+faster-whisper
+edge-tts
+pygame
+sounddevice
+scipy
+numpy
+pyautogui
+requests
+psutil

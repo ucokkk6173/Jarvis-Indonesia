@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.venv/
+.env
+
+# Audio sementara
+recordings/*.wav
+voice.mp3
+
+# Screenshot
+screenshots/
+
+# Whisper model (opsional)
+models/
+
+# VS Code
+.vscode/
